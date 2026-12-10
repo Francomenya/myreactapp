@@ -1,24 +1,48 @@
 import logo from './logo.svg';
 import './App.css';
+import { BrowserRouter as Router, Routes, Route, Link } from 'react-router-dom';
+import Firstcomponent from './components/Firstcomponent';
+import Secondcomponent from './components/Secondcomponent';
+import AboutUs from './components/Aboutus';
+import Services from './components/Services';
+import Thirdcomponent from './components/Thirdcomponent';
+import HomePage from './components/Homepage';
+import Products from './components/Products';
+import Notfound from './components/Notfound';
+
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <Router>
+      <div className="App">
+        <header className="App-header">
+          <h1>welcome to react application</h1>
+          <nav>
+          <  Link to="/" className='mylinks'>Home</Link>
+          <  Link to="/second" className='mylinks'>second</Link>
+          <  Link to="/aboutus" className='mylinks'>aboutus</Link>
+          <  Link to="/services" className='mylinks'>services</Link>
+          <  Link to="/third" className='mylinks'>third</Link>
+          <  Link to="/products" className='mylinks'>products</Link>
+
+          </nav>
+
+          <Routes>
+            <Route path="/" element={<Firstcomponent/>} />
+             <Route path="/second" element={<Secondcomponent/>} />
+             <Route path="/aboutus" element={<AboutUs/>} />
+             <Route path="/services" element={<Services/>} />
+             <Route path="/third" element={<Thirdcomponent/>} />
+             <Route path="/products" element={<Products/>} />
+            <Route path="*" element={<Notfound/>} />
+          </Routes>
+
+
+
+
+        </header>
+      </div>
+    </Router>
   );
 }
 
