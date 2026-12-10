@@ -1,4 +1,4 @@
-import logo from './logo.svg';
+
 import './App.css';
 import { BrowserRouter as Router, Routes, Route, Link } from 'react-router-dom';
 import Firstcomponent from './components/Firstcomponent';
@@ -6,7 +6,6 @@ import Secondcomponent from './components/Secondcomponent';
 import AboutUs from './components/Aboutus';
 import Services from './components/Services';
 import Thirdcomponent from './components/Thirdcomponent';
-import HomePage from './components/Homepage';
 import Products from './components/Products';
 import Notfound from './components/Notfound';
 
