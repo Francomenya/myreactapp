@@ -8,6 +8,7 @@ import Services from './components/Services';
 import Thirdcomponent from './components/Thirdcomponent';
 import Products from './components/Products';
 import Notfound from './components/Notfound';
+import Contacts from './components/Contacts';
 
 
 function App() {
@@ -23,6 +24,8 @@ function App() {
           <  Link to="/services" className='mylinks'>services</Link>
           <  Link to="/third" className='mylinks'>third</Link>
           <  Link to="/products" className='mylinks'>products</Link>
+          <  Link to="/contacts" className='mylinks'>contacts</Link>
+
 
           </nav>
 
@@ -33,6 +36,7 @@ function App() {
              <Route path="/services" element={<Services/>} />
              <Route path="/third" element={<Thirdcomponent/>} />
              <Route path="/products" element={<Products/>} />
+             <Route path="/contacts" element={<Contacts/>} />
             <Route path="*" element={<Notfound/>} />
           </Routes>
 
